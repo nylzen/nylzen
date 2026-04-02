@@ -1,42 +1,55 @@
-### Hi there 👋
+# Nelson Tugores
 
-<!--
-**nylzen/nylzen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Engineer focused on architecture, performance and scalable systems.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-<h3> 👨🏻‍💻 About Me </h3>
-
-- 🤔 &nbsp; Frontend developer and multimedia designer.
-- 🎓 &nbsp; Frontend Developer at [Zentor](https://zentor.io) | [Nucba](https://nucba.com.ar/).
-<!-- - 🌱 &nbsp; Currently learning GSAP / NextJS / Angular. -->
-- 💡 Passionate about web development, UI/UX, and creating seamless user experiences.  
-- 🤝 Open to collaborations on exciting projects and new technologies.
-
----
-  
-<h3>🛠 Tech Stack</h3>
-
-- 💻 **Frontend:** ReactJS | Next.js | TypeScript  
-- 🎨 **Styling & Animations:** Tailwind | Framer Motion | shadcn | GSAP | styled-components  
-- 🔧 **State Management:** Redux | RTK Query  
-- 🖌 **Design & Multimedia:** Figma | After Effects  
+I design interfaces that remain predictable as complexity grows.
 
 ---
 
-### 📫🤝🏻 Connect with Me
+## Approach
 
- - Connect with me on [LinkedIn](https://www.linkedin.com/in/nelsontugores/) 👨🏻‍💻
- - Shoot Me an [Email](mailto:tugoresn@gmail.com) 💌
+- Systems over screens  
+- Clarity over cleverness  
+- Performance as a constraint  
+- Consistency reduces complexity  
 
-![](https://laurencteffeau.files.wordpress.com/2020/07/firecomputergliphy.gif)
+---
+
+## What I work on
+
+- Large data interfaces  
+- Complex state management  
+- Scalable frontend architecture  
+- High-density UI systems  
+
+---
+
+## Stack (used with intent)
+
+- React / TypeScript as a rendering layer  
+- State management with clear client/server boundaries  
+- Scalable UI systems and styling strategies  
+- Rendering optimization and performance control  
+
+---
+
+## Case Study
+
+See how this approach applies in practice:  
+→ https://nelsontugores.vercel.app/case-study/zentor
+
+---
+
+## Notes
+
+Most frontend problems are not visual.  
+They are structural decisions made too late.
+
+---
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/nelsontugores/)
+- [web](https://www.nelsontugores.vercel.app)
+
+---

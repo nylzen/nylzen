@@ -1,55 +1,29 @@
-# Nelson Tugores
+# Hi, I'm Nelson 👋
 
-Frontend Engineer focused on architecture, performance and scalable systems.
+Frontend Engineer based in Argentina, with 4+ years of experience building web applications for SaaS and e-commerce products.
 
-I design interfaces that remain predictable as complexity grows.
+Currently working at **Zentor**, where I develop product features, define frontend architecture and contribute to technical decisions.
 
----
+Previously, I worked on e-commerce applications at Fizzmod and as a frontend developer and mentor at NUCBA.
 
-## Approach
+## What I work with
 
-- Systems over screens  
-- Clarity over cleverness  
-- Performance as a constraint  
-- Consistency reduces complexity  
+- **Frontend:** React, TypeScript, Next.js, Vite
+- **State & data:** Redux Toolkit, RTK Query
+- **UI:** Styled Components, Storybook
+- **Testing:** Vitest, React Testing Library
 
----
+## What I'm interested in
 
-## What I work on
+- Frontend architecture and maintainability
+- Complex user interfaces and business logic
+- Design systems and user experience
+- Performance and software quality
 
-- Large data interfaces  
-- Complex state management  
-- Scalable frontend architecture  
-- High-density UI systems  
+## Featured work
 
----
+[Zentor — Frontend Architecture Case Study](https://nelsontugores.vercel.app/case-study/zentor)
 
-## Stack (used with intent)
+## Find me
 
-- React / TypeScript as a rendering layer  
-- State management with clear client/server boundaries  
-- Scalable UI systems and styling strategies  
-- Rendering optimization and performance control  
-
----
-
-## Case Study
-
-See how this approach applies in practice:  
-→ https://nelsontugores.vercel.app/case-study/zentor
-
----
-
-## Notes
-
-Most frontend problems are not visual.  
-They are structural decisions made too late.
-
----
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/nelsontugores/)
-- [web](https://www.nelsontugores.vercel.app)
-
----
+[LinkedIn](https://www.linkedin.com/in/nelsontugores) · [Portfolio](https://nelsontugores.vercel.app)

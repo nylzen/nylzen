@@ -22,8 +22,8 @@ Previously, I worked on e-commerce applications at Fizzmod and as a frontend dev
 
 ## Featured work
 
-[Zentor — Frontend Architecture Case Study](https://nelsontugores.vercel.app/case-study/zentor)
+[Zentor — Frontend Case Study](https://nelsontugores.com.ar/case-study/zentor)
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/nelsontugores) · [Portfolio](https://nelsontugores.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/nelsontugores) · [Portfolio](https://nelsontugores.com.ar)
